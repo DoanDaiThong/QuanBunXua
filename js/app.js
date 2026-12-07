@@ -184,7 +184,11 @@ function contactPage() {
     <p class="wrap sub">Thông tin địa chỉ được ghi nhận từ menu quán cung cấp.</p>
     <div class="wrap section">
       <div class="branches">${branchCards}</div>
-      <div class="detail-note">Điện thoại trên bảng hiệu/menu: 0922 923 136 • 0528 199 268. Vui lòng kiểm tra lại số điện thoại và địa chỉ trước khi công khai website.</div>
+      <div class="detail-note">
+        Điện thoại liên hệ: 0359938570.<br>
+        <a href="${window.XUA_DATA.contact.facebookUrl}" target="_blank" rel="noopener noreferrer">Facebook Xưa</a><br>
+        <a href="mailto:${window.XUA_DATA.contact.email}">${window.XUA_DATA.contact.email}</a>
+      </div>
       <img src="${image("storefront.jpeg")}" alt="Mặt tiền quán Xưa" style="width:100%;max-height:390px;object-fit:cover;border-radius:18px;margin-top:12px">
     </div>`;
 }

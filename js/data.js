@@ -5,7 +5,7 @@ window.XUA_DATA = {
     main: {
       title: "Món chính",
       intro: "Những mẹt bún đậu và món bún chả đặc trưng của Xưa.",
-      image: "bun-dau-platter.webp",
+      image: "monan/bundaudacbiet.jpg",
     },
     side: {
       title: "Món phụ gọi thêm",
@@ -21,7 +21,7 @@ window.XUA_DATA = {
 
   branches: [
     { name: "Chi nhánh 1", address: "07 Thanh Khê 6" },
-    { name: "Chi nhánh 2", address: "87 Tản Đà" },
+    { name: "Chi nhánh 2", address: "Ngô Thị Thùy Lam" },
     { name: "Chi nhánh 3", address: "45 Dũng Sĩ Thanh Khê" },
     { name: "Chi nhánh 4", address: "326 Đống Đa" },
     { name: "Chi nhánh 5", address: "141 Hà Huy Tập" },
@@ -34,7 +34,7 @@ window.XUA_DATA = {
       price: 31000,
       category: "main",
       description: "Mẹt bún đậu kết hợp chả cốm thơm ngon.",
-      image: "bun-dau-platter.webp",
+      image: "monan/bundauchacom.jpg",
     },
     {
       id: "bun-dau-nho",
@@ -42,7 +42,7 @@ window.XUA_DATA = {
       price: 39000,
       category: "main",
       description: "Phần bún đậu nhỏ gọn, đầy đủ hương vị đặc trưng.",
-      image: "bun-dau-platter.webp",
+      image: "monan/bundaunho.jpg",
     },
     {
       id: "bun-dau-dac-biet",
@@ -50,7 +50,7 @@ window.XUA_DATA = {
       price: 46000,
       category: "main",
       description: "Mẹt bún đậu phong phú với nhiều món ăn kèm.",
-      image: "bun-dau-platter.webp",
+      image: "monan/bundaudacbiet.jpg",
     },
     {
       id: "bun-dau-lon",
@@ -58,7 +58,7 @@ window.XUA_DATA = {
       price: 76000,
       category: "main",
       description: "Phần mẹt lớn thích hợp để thưởng thức cùng bạn bè.",
-      image: "food-collage.webp",
+      image: "monan/bundaulon.jpg",
     },
     {
       id: "bun-dau-lon-doi-sun",
@@ -66,7 +66,7 @@ window.XUA_DATA = {
       price: 80000,
       category: "main",
       description: "Mẹt bún đậu lớn ăn kèm dồi sụn.",
-      image: "food-collage.webp",
+      image: "monan/bundaulondoisun.jpg",
     },
     {
       id: "bun-dau-dac-biet-xua",
@@ -74,7 +74,7 @@ window.XUA_DATA = {
       price: 80000,
       category: "main",
       description: "Phần đặc biệt dành cho hai người.",
-      image: "bun-dau-platter.webp",
+      image: "monan/2nguoi.jpg",
     },
     {
       id: "bun-dau-khong-lo-3",
@@ -82,7 +82,7 @@ window.XUA_DATA = {
       price: 115000,
       category: "main",
       description: "Mẹt lớn dành cho nhóm ba người.",
-      image: "bun-dau-platter.webp",
+      image: "monan/3nguoii.jpg",
     },
     {
       id: "bun-dau-khong-lo-4",
@@ -90,7 +90,7 @@ window.XUA_DATA = {
       price: 155000,
       category: "main",
       description: "Mẹt lớn dành cho nhóm bốn người.",
-      image: "bun-dau-platter.webp",
+      image: "monan/4nguoi.jpg",
     },
     {
       id: "bun-dau-khong-lo-5",
@@ -98,7 +98,7 @@ window.XUA_DATA = {
       price: 190000,
       category: "main",
       description: "Mẹt lớn dành cho nhóm năm người.",
-      image: "bun-dau-platter.webp",
+      image: "monan/5nguoi.jpg",
     },
     {
       id: "bun-cha-ha-noi",
@@ -106,7 +106,7 @@ window.XUA_DATA = {
       price: 38000,
       category: "main",
       description: "Bún chả với thịt nướng và nước chấm đậm đà.",
-      image: "food-collage.webp",
+      image: "monan/buncha.jpg",
     },
     {
       id: "bun-cha-ram",
@@ -114,7 +114,7 @@ window.XUA_DATA = {
       price: 42000,
       category: "main",
       description: "Bún chả ăn kèm ram chiên giòn.",
-      image: "food-collage.webp",
+      image: "monan/buncharamchien.jpg",
     },
     {
       id: "bun-cha-nem-cua-be",
@@ -122,7 +122,7 @@ window.XUA_DATA = {
       price: 47000,
       category: "main",
       description: "Bún chả kết hợp nem cua bể.",
-      image: "food-collage.webp",
+      image: "monan/bunchanemcuabe.jpg",
     },
     {
       id: "banh-trang-cuon",
@@ -130,7 +130,7 @@ window.XUA_DATA = {
       price: 2000,
       category: "side",
       description: "Món ăn kèm dùng để cuốn cùng các nguyên liệu.",
-      image: "food-collage.webp",
+      image: "monan/banhtrang.jpg",
     },
     {
       id: "bun-them",
@@ -138,7 +138,7 @@ window.XUA_DATA = {
       price: 5000,
       category: "side",
       description: "Phần bún gọi thêm.",
-      image: "bun-dau-platter.webp",
+      image: "monan/bunthem.jpg",
     },
     {
       id: "dau-ran",
@@ -146,7 +146,7 @@ window.XUA_DATA = {
       price: 5000,
       category: "side",
       description: "Đậu phụ chiên vàng, bên ngoài giòn nhẹ.",
-      image: "food-collage.webp",
+      image: "monan/dauran.jpg",
     },
     {
       id: "doi-chien",
@@ -154,7 +154,7 @@ window.XUA_DATA = {
       price: 15000,
       category: "side",
       description: "Dồi chiên thơm, dùng kèm mẹt bún đậu.",
-      image: "food-collage.webp",
+      image: "monan/doichien.jpg",
     },
     {
       id: "doi-sun",
@@ -162,7 +162,7 @@ window.XUA_DATA = {
       price: 20000,
       category: "side",
       description: "Dồi sụn với độ dai giòn đặc trưng.",
-      image: "food-collage.webp",
+      image: "monan/doisun.jpg",
     },
     {
       id: "ram-chien",
@@ -170,7 +170,7 @@ window.XUA_DATA = {
       price: 15000,
       category: "side",
       description: "Ram chiên vàng giòn.",
-      image: "food-collage.webp",
+      image: "monan/ramchien.jpg",
     },
     {
       id: "cha-com",
@@ -178,7 +178,7 @@ window.XUA_DATA = {
       price: 15000,
       category: "side",
       description: "Chả cốm thơm dẻo, đậm vị.",
-      image: "food-collage.webp",
+      image: "monan/chacom.jpg",
     },
     {
       id: "thit-luoc",
@@ -186,7 +186,7 @@ window.XUA_DATA = {
       price: 15000,
       category: "side",
       description: "Thịt luộc mềm, ăn cùng bún và rau.",
-      image: "bun-dau-platter.webp",
+      image: "monan/thitluoc.jpg",
     },
     {
       id: "tai-heo",
@@ -194,7 +194,7 @@ window.XUA_DATA = {
       price: 15000,
       category: "side",
       description: "Tai heo giòn sần sật.",
-      image: "food-collage.webp",
+      image: "monan/taiheo.jpg",
     },
     {
       id: "nem-chua-ran",
@@ -202,7 +202,7 @@ window.XUA_DATA = {
       price: 20000,
       category: "side",
       description: "Nem chua rán vàng thơm.",
-      image: "food-collage.webp",
+      image: "monan/nemchuaran.jpg",
     },
     {
       id: "pepsi",
@@ -285,4 +285,9 @@ window.XUA_DATA = {
       image: "trachanh.jpg",
     },
   ],
+
+  contact: {
+    facebookUrl: "https://www.facebook.com/share/18yqeSYzHa/?mibextid=wwXIfr",
+    email: "ngothithuylam2007@gmail.com",
+  },
 };
