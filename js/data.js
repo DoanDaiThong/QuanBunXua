@@ -21,7 +21,7 @@ window.XUA_DATA = {
 
   branches: [
     { name: "Chi nhánh 1", address: "07 Thanh Khê 6" },
-    { name: "Chi nhánh 2", address: "Ngô Thị Thùy Lam" },
+    { name: "Chi nhánh 2", address: "87 Tản Đà" },
     { name: "Chi nhánh 3", address: "45 Dũng Sĩ Thanh Khê" },
     { name: "Chi nhánh 4", address: "326 Đống Đa" },
     { name: "Chi nhánh 5", address: "141 Hà Huy Tập" },
